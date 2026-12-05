@@ -52,9 +52,9 @@ source:
   discovered_at: '2026-11-07T22:23:35.005178Z'
 workflow:
   state:
-    id: IDENTIFICATION/DATABASE_IDENTIFIED
-    label: Database identified
-    prisma_bucket: DATABASE_IDENTIFIED
+    id: SCREENING/DATABASE_SCREENED
+    label: Database screened
+    prisma_bucket: DATABASE_SCREENED
   tags: [
     ]
   eligibility:
