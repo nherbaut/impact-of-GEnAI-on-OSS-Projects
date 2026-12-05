@@ -32,9 +32,9 @@ source:
   discovered_at: '2026-11-02T22:47:30.232312Z'
 workflow:
   state:
-    id: IDENTIFICATION/DATABASE_IDENTIFIED
-    label: Database identified
-    prisma_bucket: DATABASE_IDENTIFIED
+    id: SCREENING/DATABASE_SCREENED
+    label: Database screened
+    prisma_bucket: DATABASE_SCREENED
   tags:
   - arxiv
   eligibility:
